@@ -2,5 +2,5 @@
   "upstream_version": "3.2.0",
   "deb_url_x64": "https://cdn01.teleai.com.cn/packages/3.2.0/TeleAgent-3.2.0-amd64.deb",
   "deb_url_arm64": "https://cdn01.teleai.com.cn/packages/3.2.0/TeleAgent-3.2.0-arm64.deb",
-  "last_checked": "2026-12-14T03:01:56.806726+00:00"
+  "last_checked": "2026-12-14T20:17:21.469769+00:00"
 }
