@@ -2,6 +2,9 @@
 
 [![Build & Publish TeleAgent FPK](https://github.com/mwh1987/fnos-teleagent/actions/workflows/build.yml/badge.svg)](https://github.com/mwh1987/fnos-teleagent/actions/workflows/build.yml)
 [![Changelog](https://img.shields.io/badge/Changelog-%E5%AE%98%E6%96%B9%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97-blue.svg)](CHANGELOG.md)
+[![Docker Pulls](https://img.shields.io/docker/pulls/mwh1987/teleagent-web)](https://hub.docker.com/r/mwh1987/teleagent-web)
+[![Docker Image Size](https://img.shields.io/docker/image-size/mwh1987/teleagent-web/latest)](https://hub.docker.com/r/mwh1987/teleagent-web)
+[![Docker Stars](https://img.shields.io/docker/stars/mwh1987/teleagent-web)](https://hub.docker.com/r/mwh1987/teleagent-web)
 
 本项目为中国电信自研 **星辰超级智能体（TeleAgent）** 在飞牛私有云（fnOS）上的官方规范打包工程。通过 Docker Web GUI 容器化技术，让用户可以在飞牛管理桌面中无缝体验 TeleAgent 的完整 AI 办公能力。
 
